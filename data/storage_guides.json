@@ -1,0 +1,215 @@
+{
+  "Fruits": {
+    "icon": "🍎",
+    "summary": "Separate ethylene-producing fruits from sensitive produce and refrigerate cut or very ripe fruit promptly.",
+    "guidelines": [
+      {
+        "item": "Apples",
+        "method": "Refrigerated (crisper drawer)",
+        "temp_hint": "Cool refrigerator zone (about 1–4 °C)",
+        "tips": "Store whole apples unwashed in a breathable perforated bag away from leafy greens, since apples release ethylene gas. Refrigerate sliced apples in an airtight container with a squeeze of lemon juice."
+      },
+      {
+        "item": "Bananas",
+        "method": "Room temperature, cool & shaded",
+        "temp_hint": "Room temperature until desired ripeness",
+        "tips": "Hang or rest bananas away from direct sunlight. Wrap the stems to slow browning. Once fully ripe, refrigerating slows pulp softening (the peel darkens naturally), or peel and freeze for smoothies."
+      },
+      {
+        "item": "Oranges & Citrus",
+        "method": "Cool pantry or crisper drawer",
+        "temp_hint": "Cool, airy space or refrigerator crisper",
+        "tips": "Keep whole citrus dry and well-ventilated (avoid sealed plastic bags that trap moisture and encourage mold). Chilling extends firmness; inspect regularly for soft spots or green/white mold."
+      },
+      {
+        "item": "Berries & Grapes",
+        "method": "Refrigerated, dry container",
+        "temp_hint": "Cold refrigerator shelf",
+        "tips": "Wait to wash until right before eating. Line a ventilated container with a dry paper towel to absorb excess moisture and remove any squashed fruit immediately."
+      }
+    ],
+    "avoid": "Do not seal damp fruit in airtight plastic bags, and discard fruit showing fuzzy mold or fermented odors."
+  },
+  "Vegetables": {
+    "icon": "🥕",
+    "summary": "Keep root vegetables cool and dark, and control humidity in the crisper drawer for crunchy veggies.",
+    "guidelines": [
+      {
+        "item": "Potatoes, Onions & Garlic",
+        "method": "Cool, dark, dry pantry",
+        "temp_hint": "Well-ventilated cupboard away from light",
+        "tips": "Store potatoes and onions separately because onions release gases that make potatoes sprout faster. Avoid storing whole potatoes in the refrigerator."
+      },
+      {
+        "item": "Tomatoes",
+        "method": "Room temperature stem-side down",
+        "temp_hint": "Cool counter away from direct sun",
+        "tips": "Keep underripe and firm tomatoes on the counter for better flavor. Move very ripe tomatoes to the fridge only to pause softening, and bring back to room temperature before serving."
+      },
+      {
+        "item": "Carrots, Celery & Cucumbers",
+        "method": "Refrigerator crisper drawer",
+        "temp_hint": "Cool, lightly humid crisper",
+        "tips": "Wrap lightly in a damp cloth or perforated bag to retain crispness. Keep cucumbers away from the coldest back wall to avoid chilling injury."
+      },
+      {
+        "item": "Peppers & Eggplant",
+        "method": "Refrigerator crisper",
+        "temp_hint": "Dry crisper drawer",
+        "tips": "Pat dry before storing and keep away from ethylene-producing apples or bananas to reduce wrinkling and soft spots."
+      }
+    ],
+    "avoid": "Avoid washing bulk vegetables before storage unless you dry them completely."
+  },
+  "Dairy": {
+    "icon": "🥛",
+    "summary": "Keep dairy consistently chilled on interior refrigerator shelves — not the warmer door.",
+    "guidelines": [
+      {
+        "item": "Milk & Cream",
+        "method": "Interior refrigerator shelf",
+        "temp_hint": "Coldest steady shelf (about 1–4 °C)",
+        "tips": "Avoid storing milk in the fridge door where temperatures fluctuate every time it opens. Keep tightly capped and return to the fridge promptly after pouring."
+      },
+      {
+        "item": "Yogurt & Curd",
+        "method": "Refrigerated, sealed lid",
+        "temp_hint": "Interior middle/bottom shelf",
+        "tips": "Always use a clean, dry spoon to prevent introducing contaminants. Follow date markings and check for unusual odors or surface mold."
+      },
+      {
+        "item": "Cheese & Paneer",
+        "method": "Wrapped snugly in fridge",
+        "temp_hint": "Cheese/chiller drawer",
+        "tips": "Wrap hard cheeses in wax/parchment paper inside a loose container so they breathe without drying. Keep fresh paneer submerged in clean drinking water in a sealed box, changing the water periodically."
+      }
+    ],
+    "avoid": "Never leave dairy products sitting out at warm room temperature for extended periods."
+  },
+  "Grains & Pulses": {
+    "icon": "🌾",
+    "summary": "Moisture, heat, and pests are the main enemies of dry grains — seal tightly in a cool cupboard.",
+    "guidelines": [
+      {
+        "item": "Rice, Lentils & Beans",
+        "method": "Airtight container in pantry",
+        "temp_hint": "Cool, dry, dark cupboard",
+        "tips": "Transfer opened bags into airtight glass or food-grade plastic jars. Label containers with purchase or transfer dates so older batches are used first (FIFO)."
+      },
+      {
+        "item": "Flour & Oats",
+        "method": "Sealed dry container",
+        "temp_hint": "Cool pantry (whole-grain flours may be chilled)",
+        "tips": "Keep away from steam near stoves. Whole-wheat flour contains natural oils that stay fresher longer in a tightly sealed container inside the fridge or freezer."
+      },
+      {
+        "item": "Cooked Rice & Grains",
+        "method": "Shallow airtight container in fridge",
+        "temp_hint": "Cool quickly and refrigerate promptly",
+        "tips": "Divide large pots into shallow containers so they chill quickly. Reheat thoroughly until steaming hot before eating, and avoid leaving cooked rice at room temperature."
+      }
+    ],
+    "avoid": "Do not scoop dry grains with a wet spoon, as moisture encourages clumping and mold."
+  },
+  "Proteins": {
+    "icon": "🥚",
+    "summary": "Store raw proteins sealed on the lowest refrigerator shelf to prevent cross-contamination.",
+    "guidelines": [
+      {
+        "item": "Eggs",
+        "method": "Original carton on interior shelf",
+        "temp_hint": "Steady cool refrigerator shelf",
+        "tips": "Keep eggs in their protective carton rather than the door rack. The carton reduces moisture loss and prevents eggs from absorbing strong fridge odors."
+      },
+      {
+        "item": "Tofu & Plant Proteins",
+        "method": "Refrigerated, airtight box",
+        "temp_hint": "Interior shelf",
+        "tips": "Once opened, keep submerged in fresh filtered water in a covered container and refresh the water regularly."
+      },
+      {
+        "item": "Raw Meat, Poultry & Fish",
+        "method": "Sealed tray on bottom shelf or frozen",
+        "temp_hint": "Coldest bottom shelf (or freezer)",
+        "tips": "Always keep raw items physically separated from ready-to-eat foods. Portion and freeze items you do not plan to cook soon, and thaw safely inside the refrigerator."
+      }
+    ],
+    "avoid": "Never rely on appearance alone to judge raw meat, fish, or egg safety."
+  },
+  "Herbs & Leafy Greens": {
+    "icon": "🥬",
+    "summary": "Balance light moisture with airflow to keep greens crisp and vibrant.",
+    "guidelines": [
+      {
+        "item": "Spinach, Lettuce & Coriander",
+        "method": "Dry paper towel in breathable box",
+        "temp_hint": "High-humidity crisper drawer",
+        "tips": "Remove wilted leaves before storing. Loosely wrap unwashed greens in a slightly absorbent kitchen towel inside a vented container to prevent sliminess."
+      },
+      {
+        "item": "Fresh Basil & Mint",
+        "method": "Trim stems like a bouquet",
+        "temp_hint": "Cool counter for basil; chilled loosely covered for mint",
+        "tips": "Trim stem ends and place in a small jar with a little fresh water. Keep basil out of very cold fridge corners, which blacken its leaves."
+      }
+    ],
+    "avoid": "Avoid crushing delicate leaves beneath heavier jars or fruits in the crisper."
+  },
+  "Bakery": {
+    "icon": "🍞",
+    "summary": "Choose airtight room-temperature storage for short-term use, or freeze slices to stop staleness.",
+    "guidelines": [
+      {
+        "item": "Sliced Bread & Buns",
+        "method": "Bread box or sealed bag (or freeze)",
+        "temp_hint": "Cool dry spot away from heat",
+        "tips": "Keep daily bread tightly sealed at room temperature. If you won't finish a loaf soon, freeze extra slices and toast them directly from frozen as needed."
+      },
+      {
+        "item": "Rotis, Tortillas & Flatbreads",
+        "method": "Wrapped in clean cloth inside airtight box",
+        "temp_hint": "Refrigerate once fully cooled",
+        "tips": "Allow warm flatbreads to cool slightly so trapped steam does not cause soggy spots and early mold."
+      }
+    ],
+    "avoid": "Discard the entire loaf if visible mold spots appear, since fungal roots can spread invisibly through soft bread."
+  },
+  "Beverages": {
+    "icon": "🧃",
+    "summary": "Seal tightly after opening and chill perishable juices and plant milks immediately.",
+    "guidelines": [
+      {
+        "item": "Fresh Juices & Smoothies",
+        "method": "Tightly sealed bottle in fridge",
+        "temp_hint": "Cold interior shelf",
+        "tips": "Fill bottles with minimal air gap to reduce oxidation and flavor loss. Shake gently before serving and inspect for fizzing or sour smells."
+      },
+      {
+        "item": "Plant Milks & Opened Cartons",
+        "method": "Upright and tightly capped",
+        "temp_hint": "Refrigerator shelf",
+        "tips": "Follow the manufacturer's opened-storage instructions on the carton and consume promptly after opening."
+      }
+    ],
+    "avoid": "Do not drink directly from large shared cartons, as it accelerates spoilage."
+  },
+  "Other": {
+    "icon": "📦",
+    "summary": "Follow label directions, practice First-In First-Out (FIFO), and keep opened jars clean.",
+    "guidelines": [
+      {
+        "item": "Sauces, Jams & Pickles",
+        "method": "Clean dry spoon; follow label",
+        "temp_hint": "Refrigerate after opening if labeled",
+        "tips": "Wipe jar rims clean before resealing so crusted residue does not encourage mold growth. Rotate older items to the front of the shelf."
+      },
+      {
+        "item": "Nuts & Seeds",
+        "method": "Airtight dark jar",
+        "temp_hint": "Cool pantry or refrigerator",
+        "tips": "Natural oils turn rancid faster in warm sunlight; keeping extra stock chilled helps maintain freshness."
+      }
+    ],
+    "avoid": "Always check packaging seals, odor, and visible surface changes before using pantry leftovers."
+  }
+}

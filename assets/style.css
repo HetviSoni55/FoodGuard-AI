@@ -1,0 +1,541 @@
+/* FoodGuard AI - Custom Responsive Theme
+ * Palette: Emerald Green (#059669), Deep Forest (#064E3B),
+ * Sage Green (#D1FAE5 / #A7F3D0), Cream (#FAF8F2), White (#FFFFFF)
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+:root {
+    --fg-emerald-dark: #064E3B;
+    --fg-emerald: #059669;
+    --fg-emerald-light: #10B981;
+    --fg-sage: #A7F3D0;
+    --fg-sage-soft: #D1FAE5;
+    --fg-mint: #ECFDF5;
+    --fg-cream: #FAF8F2;
+    --fg-cream-warm: #F4EFE4;
+    --fg-white: #FFFFFF;
+    --fg-text: #0F2922;
+    --fg-muted: #4B635B;
+    --fg-orange: #D97706;
+    --fg-orange-bg: #FEF3C7;
+    --fg-red: #DC2626;
+    --fg-red-bg: #FEE2E2;
+    --fg-slate: #475569;
+    --fg-slate-bg: #F1F5F9;
+    --fg-shadow: 0 8px 28px rgba(6, 78, 59, 0.07);
+    --fg-shadow-hover: 0 14px 36px rgba(6, 78, 59, 0.13);
+    --fg-radius: 18px;
+}
+
+/* Global app background & typography */
+html, body, [class*="css"], .stApp {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+    color: var(--fg-text);
+}
+
+.stApp {
+    background: linear-gradient(160deg, #FAF8F2 0%, #F4F9F5 45%, #F6F2E8 100%) !important;
+}
+
+h1, h2, h3, h4, .fg-heading {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif !important;
+    color: var(--fg-emerald-dark);
+    letter-spacing: -0.02em;
+}
+
+/* Hide default Streamlit footer, deploy button, and reduce top bloat */
+footer { visibility: hidden; }
+#MainMenu { visibility: hidden; }
+[data-testid="stDeployButton"],
+.stDeployButton { display: none !important; }
+header[data-testid="stHeader"] {
+    background: rgba(250, 248, 242, 0.85) !important;
+    backdrop-filter: blur(8px);
+    height: 3.2rem !important;
+}
+header[data-testid="stHeader"] button,
+[data-testid="collapsedControl"] button {
+    color: #064E3B !important;
+}
+
+.block-container {
+    padding-top: 3.85rem !important;
+    padding-bottom: 3rem !important;
+    max-width: 1220px !important;
+}
+
+/* Sidebar styling */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #064E3B 0%, #065F46 65%, #047857 100%) !important;
+    border-right: 1px solid rgba(167, 243, 208, 0.25);
+}
+
+section[data-testid="stSidebar"] * {
+    color: #ECFDF5 !important;
+}
+
+section[data-testid="stSidebar"] .stRadio > div {
+    gap: 0.35rem;
+}
+
+section[data-testid="stSidebar"] .stRadio label {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 0.58rem 0.85rem;
+    margin-bottom: 0.15rem;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+section[data-testid="stSidebar"] .stRadio label:hover {
+    background: rgba(167, 243, 208, 0.18);
+    border-color: rgba(167, 243, 208, 0.45);
+    transform: translateX(3px);
+}
+
+section[data-testid="stSidebar"] .stRadio label[data-checked="true"],
+section[data-testid="stSidebar"] .stRadio div[role="radiogroup"] label:has(input:checked) {
+    background: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
+}
+
+section[data-testid="stSidebar"] .stRadio div[role="radiogroup"] label:has(input:checked) p,
+section[data-testid="stSidebar"] .stRadio div[role="radiogroup"] label:has(input:checked) span {
+    color: #064E3B !important;
+    font-weight: 700 !important;
+}
+
+section[data-testid="stSidebar"] hr {
+    border-color: rgba(209, 250, 229, 0.22) !important;
+}
+
+/* Sidebar brand box */
+.fg-brand-box {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.4rem 0.25rem 0.85rem 0.25rem;
+}
+
+.fg-brand-logo {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.2));
+}
+
+.fg-brand-title {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 1.25rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #FFFFFF !important;
+    margin: 0;
+}
+
+.fg-brand-sub {
+    font-size: 0.72rem;
+    color: #A7F3D0 !important;
+    margin-top: 2px;
+    letter-spacing: 0.02em;
+}
+
+.fg-sidebar-note {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(167, 243, 208, 0.25);
+    border-radius: 12px;
+    padding: 0.75rem;
+    font-size: 0.78rem;
+    line-height: 1.45;
+    color: #D1FAE5 !important;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button,
+.stFormSubmitButton > button {
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+    border: 1px solid #A7F3D0 !important;
+    background: #FFFFFF !important;
+    color: #064E3B !important;
+    padding: 0.5rem 1.15rem !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 3px 10px rgba(6, 78, 59, 0.06) !important;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover,
+.stFormSubmitButton > button:hover {
+    border-color: #059669 !important;
+    background: #ECFDF5 !important;
+    color: #064E3B !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 8px 20px rgba(5, 150, 105, 0.14) !important;
+}
+
+.stButton > button[kind="primary"],
+.stFormSubmitButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #059669 0%, #047857 100%) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    box-shadow: 0 6px 18px rgba(5, 150, 105, 0.28) !important;
+}
+
+.stButton > button[kind="primary"]:hover,
+.stFormSubmitButton > button[kind="primary"]:hover {
+    background: linear-gradient(135deg, #10B981 0%, #059669 100%) !important;
+    color: #FFFFFF !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 10px 24px rgba(5, 150, 105, 0.34) !important;
+}
+
+/* Hero Banner */
+.fg-hero {
+    background: linear-gradient(135deg, #FFFFFF 0%, #ECFDF5 58%, #F4EFE4 100%);
+    border: 1px solid #A7F3D0;
+    border-radius: 24px;
+    padding: 2.2rem 2.4rem;
+    box-shadow: var(--fg-shadow);
+    margin-bottom: 1.4rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.fg-hero-pill {
+    display: inline-block;
+    background: #D1FAE5;
+    color: #065F46;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.32rem 0.85rem;
+    border-radius: 999px;
+    margin-bottom: 0.9rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.fg-hero-title {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+    font-weight: 800;
+    line-height: 1.12;
+    color: #064E3B;
+    margin: 0 0 0.65rem 0;
+}
+
+.fg-hero-tagline {
+    font-size: 1.08rem;
+    font-weight: 600;
+    color: #059669;
+    margin-bottom: 0.75rem;
+}
+
+.fg-hero-desc {
+    font-size: 0.96rem;
+    line-height: 1.65;
+    color: var(--fg-muted);
+    margin: 0;
+}
+
+/* Page header */
+.fg-page-header {
+    background: linear-gradient(135deg, #FFFFFF 0%, #ECFDF5 100%);
+    border: 1px solid #D1FAE5;
+    border-left: 5px solid #059669;
+    border-radius: 18px;
+    padding: 1.25rem 1.55rem;
+    margin-bottom: 1.35rem;
+    box-shadow: var(--fg-shadow);
+}
+
+.fg-page-header h1 {
+    font-size: 1.65rem;
+    font-weight: 800;
+    margin: 0 0 0.28rem 0;
+    color: #064E3B;
+}
+
+.fg-page-header p {
+    margin: 0;
+    font-size: 0.93rem;
+    color: var(--fg-muted);
+}
+
+/* Generic Card */
+.fg-card {
+    background: var(--fg-white);
+    border: 1px solid #E2EFE8;
+    border-radius: var(--fg-radius);
+    padding: 1.25rem 1.35rem;
+    box-shadow: var(--fg-shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    height: 100%;
+    min-height: 168px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0.9rem;
+}
+
+.fg-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--fg-shadow-hover);
+    border-color: #A7F3D0;
+}
+
+.fg-card-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    background: #ECFDF5;
+    border: 1px solid #A7F3D0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    margin-bottom: 0.75rem;
+}
+
+.fg-card h3 {
+    font-size: 1.06rem;
+    font-weight: 700;
+    margin: 0 0 0.4rem 0;
+    color: #064E3B;
+}
+
+.fg-card p {
+    font-size: 0.89rem;
+    line-height: 1.55;
+    color: var(--fg-muted);
+    margin: 0;
+}
+
+/* KPI Metric Card */
+.fg-kpi {
+    background: #FFFFFF;
+    border: 1px solid #E2EFE8;
+    border-radius: 16px;
+    padding: 1.05rem 1.2rem;
+    box-shadow: var(--fg-shadow);
+    transition: transform 0.2s ease;
+    margin-bottom: 0.6rem;
+    min-height: 118px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.fg-kpi:hover {
+    transform: translateY(-2px);
+}
+
+.fg-kpi-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--fg-muted);
+    margin-bottom: 0.32rem;
+}
+
+.fg-kpi-value {
+    font-family: 'Plus Jakarta Sans', sans-serif !important;
+    font-size: 1.85rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #064E3B;
+}
+
+.fg-kpi-sub {
+    font-size: 0.78rem;
+    color: var(--fg-muted);
+    margin-top: 0.25rem;
+}
+
+.fg-kpi-green { border-top: 4px solid #10B981; }
+.fg-kpi-orange { border-top: 4px solid #F59E0B; }
+.fg-kpi-red { border-top: 4px solid #EF4444; }
+.fg-kpi-slate { border-top: 4px solid #64748B; }
+
+/* Badges */
+.fg-badge {
+    display: inline-block;
+    padding: 0.22rem 0.68rem;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+}
+
+.fg-badge-green { background: #D1FAE5; color: #065F46; }
+.fg-badge-orange { background: #FEF3C7; color: #92400E; }
+.fg-badge-red { background: #FEE2E2; color: #991B1B; }
+.fg-badge-slate { background: #F1F5F9; color: #334155; }
+
+/* Scanner Result Banner */
+.fg-result-card {
+    border-radius: 20px;
+    padding: 1.4rem 1.55rem;
+    box-shadow: var(--fg-shadow);
+    margin-bottom: 1rem;
+    border: 1.5px solid transparent;
+}
+
+.fg-result-fresh {
+    background: linear-gradient(135deg, #ECFDF5 0%, #FFFFFF 100%);
+    border-color: #10B981;
+}
+
+.fg-result-spoiled {
+    background: linear-gradient(135deg, #FEF2F2 0%, #FFFFFF 100%);
+    border-color: #EF4444;
+}
+
+.fg-result-uncertain {
+    background: linear-gradient(135deg, #FFFBEB 0%, #FFFFFF 100%);
+    border-color: #F59E0B;
+}
+
+/* Safety disclaimer callout */
+.fg-disclaimer {
+    background: #FFFBEB;
+    border: 1px solid #FDE68A;
+    border-left: 4px solid #D97706;
+    border-radius: 14px;
+    padding: 0.9rem 1.1rem;
+    font-size: 0.85rem;
+    line-height: 1.55;
+    color: #78350F;
+    margin: 0.9rem 0;
+}
+
+/* Empty state */
+.fg-empty {
+    background: #FFFFFF;
+    border: 2px dashed #A7F3D0;
+    border-radius: 18px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    margin: 0.8rem 0;
+}
+
+.fg-empty-icon {
+    font-size: 2.2rem;
+    margin-bottom: 0.45rem;
+}
+
+.fg-empty h4 {
+    margin: 0 0 0.35rem 0;
+    color: #064E3B;
+    font-size: 1.05rem;
+}
+
+.fg-empty p {
+    margin: 0;
+    color: var(--fg-muted);
+    font-size: 0.9rem;
+}
+
+/* Step cards */
+.fg-step {
+    background: #FFFFFF;
+    border: 1px solid #D1FAE5;
+    border-radius: 18px;
+    padding: 1.2rem 1.25rem;
+    box-shadow: var(--fg-shadow);
+    height: 100%;
+    margin-bottom: 0.8rem;
+}
+
+.fg-step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    background: #059669;
+    color: #FFFFFF;
+    font-weight: 800;
+    font-size: 0.86rem;
+    margin-bottom: 0.55rem;
+}
+
+/* Recipe card */
+.fg-recipe-card {
+    background: #FFFFFF;
+    border: 1px solid #E2EFE8;
+    border-left: 5px solid #059669;
+    border-radius: 18px;
+    padding: 1.25rem 1.4rem;
+    box-shadow: var(--fg-shadow);
+    margin-bottom: 1rem;
+}
+
+/* Streamlit input polish */
+div[data-baseweb="input"] > div,
+div[data-baseweb="select"] > div,
+div[data-baseweb="textarea"] > div {
+    border-radius: 12px !important;
+    border-color: #CBDCD4 !important;
+    background-color: #FFFFFF !important;
+}
+
+div[data-testid="stFileUploader"] {
+    background: #FFFFFF;
+    border: 2px dashed #6EE7B7;
+    border-radius: 18px;
+    padding: 0.8rem;
+}
+
+/* Tabs */
+button[data-baseweb="tab"] {
+    font-weight: 600 !important;
+    color: var(--fg-muted) !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    color: #059669 !important;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .block-container {
+        padding-left: 1rem !important;
+        padding-right: 1rem !important;
+        padding-top: 3.6rem !important;
+    }
+    .fg-hero {
+        padding: 1.4rem 1.25rem;
+    }
+    .fg-hero-title {
+        font-size: 1.7rem;
+    }
+    .fg-kpi-value {
+        font-size: 1.5rem;
+    }
+}
+
+/* Ensure crisp dark labels on light theme widgets */
+label, .stWidgetLabel p, [data-testid="stWidgetLabel"] p {
+    color: #0F2922 !important;
+    font-weight: 600 !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p {
+    color: #ECFDF5 !important;
+}
+
+/* Emerald accent for tabs & expanders */
+button[data-baseweb="tab"][aria-selected="true"] {
+    border-bottom-color: #059669 !important;
+}
+
+div[data-testid="stExpander"] details summary {
+    background-color: #FFFFFF !important;
+    color: #064E3B !important;
+    border-radius: 12px !important;
+}

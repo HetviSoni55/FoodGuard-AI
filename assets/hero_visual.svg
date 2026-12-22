@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="520" height="380" role="img" aria-label="AI Food Freshness Scanning Illustration">
+  <defs>
+    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4EFE4"/>
+    </linearGradient>
+    <linearGradient id="appleGrad" x1="25%" y1="15%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#F87171"/>
+      <stop offset="50%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#991B1B"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="20%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="45%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <linearGradient id="bananaGrad" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="60%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#CA8A04"/>
+    </linearGradient>
+    <linearGradient id="scanLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#059669" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#064E3B" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Soft outer backdrop -->
+  <rect x="16" y="16" width="488" height="348" rx="32" fill="url(#bgCard)" stroke="#A7F3D0" stroke-width="1.5"/>
+
+  <!-- Decorative soft blobs -->
+  <circle cx="96" cy="84" r="56" fill="#D1FAE5" opacity="0.65"/>
+  <circle cx="430" cy="296" r="68" fill="#A7F3D0" opacity="0.4"/>
+  <circle cx="420" cy="80" r="34" fill="#FEF3C7" opacity="0.7"/>
+
+  <!-- AI Scanner frame -->
+  <g filter="url(#softShadow)">
+    <rect x="92" y="54" width="336" height="248" rx="26" fill="#FFFFFF" stroke="#D1FAE5" stroke-width="2"/>
+  </g>
+
+  <!-- Scanner corner brackets -->
+  <path d="M120 96 L120 78 L138 78" fill="none" stroke="#059669" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M382 78 L400 78 L400 96" fill="none" stroke="#059669" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120 260 L120 278 L138 278" fill="none" stroke="#059669" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M382 278 L400 278 L400 260" fill="none" stroke="#059669" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Ground shadow under fruits -->
+  <ellipse cx="260" cy="236" rx="112" ry="15" fill="#064E3B" opacity="0.1"/>
+
+  <!-- Banana (back right) -->
+  <path d="M282 142 C320 128 358 152 368 198 C350 180 322 172 288 182 C278 185 270 176 272 164 Z" fill="url(#bananaGrad)" stroke="#A16207" stroke-width="1.5"/>
+  <path d="M282 142 L277 132" stroke="#713F12" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Orange (left) -->
+  <circle cx="196" cy="196" r="40" fill="url(#orangeGrad)"/>
+  <ellipse cx="182" cy="180" rx="10" ry="6" fill="#FFFFFF" opacity="0.28" transform="rotate(-25 182 180)"/>
+  <circle cx="196" cy="158" r="3" fill="#78350F"/>
+  <path d="M196 156 C206 144 218 144 222 152 C214 160 203 160 196 156 Z" fill="#10B981"/>
+
+  <!-- Apple (center hero) -->
+  <path d="M258 148 C242 136 218 148 218 178 C218 212 242 238 258 232 C274 238 298 212 298 178 C298 148 274 136 258 148 Z" fill="url(#appleGrad)"/>
+  <ellipse cx="239" cy="172" rx="8" ry="16" fill="#FFFFFF" opacity="0.25" transform="rotate(-14 239 172)"/>
+  <path d="M258 147 C259 135 264 128 270 124" stroke="#78350F" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M261 134 C272 122 288 122 292 132 C281 142 269 141 261 134 Z" fill="#059669"/>
+
+  <!-- Horizontal scan beam -->
+  <rect x="118" y="184" width="284" height="4" rx="2" fill="url(#scanLine)"/>
+  <rect x="118" y="170" width="284" height="16" fill="#10B981" opacity="0.09"/>
+
+  <!-- Floating status badge: Top Left -->
+  <g filter="url(#softShadow)">
+    <rect x="44" y="114" width="140" height="48" rx="14" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="1.5"/>
+    <circle cx="68" cy="138" r="10" fill="#D1FAE5"/>
+    <path d="M63.5 138 L66.8 141.3 L72.8 135.2" fill="none" stroke="#059669" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="86" y="134" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#064E3B">MobileNetV2</text>
+    <text x="86" y="149" font-family="Inter, Segoe UI, sans-serif" font-size="10" fill="#059669">CNN Vision Ready</text>
+  </g>
+
+  <!-- Floating status badge: Bottom Right -->
+  <g filter="url(#softShadow)">
+    <rect x="318" y="250" width="156" height="58" rx="16" fill="#064E3B"/>
+    <text x="336" y="274" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="600" fill="#A7F3D0">SAMPLE CLASSES</text>
+    <text x="336" y="294" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Fresh vs. Spoiled</text>
+  </g>
+
+  <!-- Bottom caption pill -->
+  <rect x="136" y="320" width="248" height="28" rx="14" fill="#D1FAE5" opacity="0.8"/>
+  <text x="260" y="338" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11.5" font-weight="600" fill="#065F46">Apple · Banana · Orange Freshness AI</text>
+</svg>

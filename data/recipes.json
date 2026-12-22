@@ -1,0 +1,290 @@
+[
+  {
+    "id": "rec_01",
+    "name": "Warm Cinnamon Apple Oat Bowl",
+    "category": "Breakfast",
+    "prep_time_min": 12,
+    "difficulty": "Easy",
+    "key_ingredients": ["apple", "oats", "milk"],
+    "optional_ingredients": ["cinnamon", "honey", "banana", "nuts"],
+    "steps": [
+      "Wash, core, and dice 1 fresh apple into small bite-sized cubes.",
+      "Simmer 1/2 cup oats with 1 cup milk (or water) on low heat for 5–6 minutes, stirring occasionally.",
+      "Stir in the diced apples and a pinch of cinnamon until slightly tender.",
+      "Top with a drizzle of honey or chopped nuts and serve warm."
+    ],
+    "tip": "Ideal for using slightly soft but still fresh apples before they spoil."
+  },
+  {
+    "id": "rec_02",
+    "name": "Honey Apple Banana Smoothie",
+    "category": "Beverage",
+    "prep_time_min": 5,
+    "difficulty": "Easy",
+    "key_ingredients": ["apple", "banana", "milk"],
+    "optional_ingredients": ["yogurt", "honey", "cinnamon"],
+    "steps": [
+      "Core and slice 1 fresh apple and peel 1 ripe banana.",
+      "Add the fruit, 1 cup chilled milk (or 1/2 cup yogurt + 1/2 cup water), and a pinch of cinnamon to a blender.",
+      "Blend until smooth and creamy. Add honey only if extra sweetness is needed.",
+      "Pour into a chilled glass and enjoy immediately."
+    ],
+    "tip": "Speckled ripe bananas add natural sweetness so you can skip refined sugar."
+  },
+  {
+    "id": "rec_03",
+    "name": "Classic Ripe Banana Pancakes",
+    "category": "Breakfast",
+    "prep_time_min": 15,
+    "difficulty": "Easy",
+    "key_ingredients": ["banana", "flour", "milk"],
+    "optional_ingredients": ["egg", "baking powder", "honey", "butter"],
+    "steps": [
+      "Mash 1 very ripe banana smoothly with a fork in a mixing bowl.",
+      "Whisk in 1 egg (or 2 tbsp yogurt), 3/4 cup milk, and 1 cup flour with 1 tsp baking powder until just combined.",
+      "Lightly grease a pan on medium-low heat and pour small ladles of batter.",
+      "Cook 2 minutes per side until golden brown and serve warm."
+    ],
+    "tip": "A great zero-waste breakfast for ripe bananas."
+  },
+  {
+    "id": "rec_04",
+    "name": "Zesty Orange & Apple Fruit Salad",
+    "category": "Snack",
+    "prep_time_min": 8,
+    "difficulty": "Easy",
+    "key_ingredients": ["orange", "apple"],
+    "optional_ingredients": ["banana", "mint", "honey", "lemon"],
+    "steps": [
+      "Peel 1 fresh orange and separate into bite-sized segments.",
+      "Wash and slice 1 crisp apple into thin wedges; optionally slice a ripe banana.",
+      "Toss everything gently with a teaspoon of orange juice or lemon juice to prevent browning.",
+      "Garnish with torn fresh mint leaves and serve chilled."
+    ],
+    "tip": "Citrus juice naturally keeps cut apples looking bright and fresh."
+  },
+  {
+    "id": "rec_05",
+    "name": "Orange Citrus Ginger Refresher",
+    "category": "Beverage",
+    "prep_time_min": 7,
+    "difficulty": "Easy",
+    "key_ingredients": ["orange"],
+    "optional_ingredients": ["ginger", "mint", "honey", "lemon"],
+    "steps": [
+      "Juice 2 fresh oranges (or blend peeled segments with a splash of chilled water and strain).",
+      "Stir in a small pinch of grated ginger and a few lightly crushed mint leaves.",
+      "Add ice cubes and honey to taste.",
+      "Serve immediately for maximum freshness."
+    ],
+    "tip": "Quick way to rescue oranges that are starting to look dry on the peel."
+  },
+  {
+    "id": "rec_06",
+    "name": "Banana Oat Mug Muffin",
+    "category": "Snack",
+    "prep_time_min": 6,
+    "difficulty": "Easy",
+    "key_ingredients": ["banana", "oats", "milk"],
+    "optional_ingredients": ["cocoa", "cinnamon", "nuts"],
+    "steps": [
+      "Mash 1 ripe banana directly in a microwave-safe mug.",
+      "Stir in 4 tbsp oats, 2 tbsp milk, and a pinch of cinnamon (or cocoa powder).",
+      "Microwave for 90–120 seconds until puffed and set in the center.",
+      "Let cool for 1 minute before eating."
+    ],
+    "tip": "Single-serving snack that prevents single leftover bananas from going to waste."
+  },
+  {
+    "id": "rec_07",
+    "name": "Caramelized Apple Cinnamon Toast",
+    "category": "Breakfast",
+    "prep_time_min": 10,
+    "difficulty": "Easy",
+    "key_ingredients": ["apple", "bread"],
+    "optional_ingredients": ["butter", "cinnamon", "honey", "yogurt"],
+    "steps": [
+      "Thinly slice 1 fresh apple and sauté in a pan with a tiny knob of butter and cinnamon for 4 minutes.",
+      "Toast 2 slices of bread until golden and crisp.",
+      "Spread a spoonful of yogurt or butter over the toast and layer warm apples on top.",
+      "Drizzle lightly with honey and serve."
+    ],
+    "tip": "Uses both bread nearing staleness and softening apples together."
+  },
+  {
+    "id": "rec_08",
+    "name": "Savory Banana & Spinach Omelette",
+    "category": "Meal",
+    "prep_time_min": 10,
+    "difficulty": "Easy",
+    "key_ingredients": ["spinach", "egg"],
+    "optional_ingredients": ["onion", "tomato", "cheese", "bread"],
+    "steps": [
+      "Rinse and finely chop a handful of fresh spinach and half an onion.",
+      "Sauté onion and spinach in a lightly oiled pan for 2–3 minutes until wilted.",
+      "Whisk 2 eggs with salt and pepper, pour over the greens, and cook on low until set.",
+      "Fold gently and serve with toast."
+    ],
+    "tip": "Fast, nutritious meal to use up delicate leafy greens before they wilt."
+  },
+  {
+    "id": "rec_09",
+    "name": "Quick Vegetable Fried Rice",
+    "category": "Meal",
+    "prep_time_min": 15,
+    "difficulty": "Easy",
+    "key_ingredients": ["rice", "carrot", "onion"],
+    "optional_ingredients": ["spinach", "egg", "garlic", "pepper"],
+    "steps": [
+      "Finely dice fresh carrots, onions, and any crisp fridge vegetables.",
+      "Heat a teaspoon of oil in a pan and stir-fry vegetables for 3–4 minutes.",
+      "Add leftover chilled cooked rice and stir well on medium-high heat until steaming hot.",
+      "Season with salt, pepper, or soy sauce and serve."
+    ],
+    "tip": "Chilled cooked rice (properly refrigerated) makes the best non-sticky fried rice."
+  },
+  {
+    "id": "rec_10",
+    "name": "Fresh Tomato & Garlic Bruschetta",
+    "category": "Snack",
+    "prep_time_min": 10,
+    "difficulty": "Easy",
+    "key_ingredients": ["tomato", "bread"],
+    "optional_ingredients": ["garlic", "basil", "onion", "olive oil"],
+    "steps": [
+      "Dice 2 ripe fresh tomatoes and toss with chopped basil, a pinch of salt, and a little oil.",
+      "Toast slightly dry bread slices until crisp.",
+      "Rub toast gently with a cut garlic clove (optional) and spoon tomatoes on top.",
+      "Serve right away while crisp."
+    ],
+    "tip": "Dry day-old bread holds juicy toppings even better than ultra-soft bread."
+  },
+  {
+    "id": "rec_11",
+    "name": "Roasted Carrot & Potato Hash",
+    "category": "Meal",
+    "prep_time_min": 25,
+    "difficulty": "Easy",
+    "key_ingredients": ["potato", "carrot", "onion"],
+    "optional_ingredients": ["garlic", "egg", "herbs"],
+    "steps": [
+      "Scrub and cube potatoes and carrots into uniform small pieces.",
+      "Toss with 1 tbsp oil, salt, pepper, and chopped onion.",
+      "Pan-roast covered for 12–15 minutes, then uncover until edges turn golden and crisp.",
+      "Top with herbs or a cooked egg."
+    ],
+    "tip": "Uniform cubes ensure even cooking and great crispy edges."
+  },
+  {
+    "id": "rec_12",
+    "name": "Cooling Cucumber Mint Yogurt Bowl",
+    "category": "Side",
+    "prep_time_min": 6,
+    "difficulty": "Easy",
+    "key_ingredients": ["cucumber", "yogurt"],
+    "optional_ingredients": ["mint", "coriander", "cumin"],
+    "steps": [
+      "Grate or finely dice half a crisp fresh cucumber.",
+      "Whisk 1 cup chilled yogurt until smooth with a pinch of salt and roasted cumin.",
+      "Fold in cucumber and finely chopped fresh mint or coriander.",
+      "Serve chilled alongside rice, roti, or wraps."
+    ],
+    "tip": "Great way to refresh both opened yogurt and cucumbers."
+  },
+  {
+    "id": "rec_13",
+    "name": "Spiced Orange Yogurt Parfait",
+    "category": "Breakfast",
+    "prep_time_min": 6,
+    "difficulty": "Easy",
+    "key_ingredients": ["orange", "yogurt"],
+    "optional_ingredients": ["oats", "honey", "nuts", "apple"],
+    "steps": [
+      "Peel 1 fresh orange and cut segments into small chunks, catching any juice.",
+      "Layer thick yogurt, orange pieces, and toasted oats in a glass.",
+      "Drizzle the collected orange juice or a tiny bit of honey over the top.",
+      "Finish with crushed nuts if available."
+    ],
+    "tip": "Pairs fresh citrus with yogurt nearing its best-before date."
+  },
+  {
+    "id": "rec_14",
+    "name": "Hearty Tomato & Lentil Soup",
+    "category": "Meal",
+    "prep_time_min": 25,
+    "difficulty": "Medium",
+    "key_ingredients": ["tomato", "lentils", "onion"],
+    "optional_ingredients": ["carrot", "garlic", "ginger", "bread"],
+    "steps": [
+      "Rinse 1/2 cup red lentils thoroughly.",
+      "Sauté chopped onion and optional carrot/garlic in a pot for 3 minutes.",
+      "Add chopped ripe tomatoes, lentils, and 2.5 cups water; simmer 15–18 minutes until soft.",
+      "Season with salt and pepper, blend slightly if preferred, and serve with toasted bread."
+    ],
+    "tip": "Ripe fresh tomatoes blend smoothly and deepen the soup flavor."
+  },
+  {
+    "id": "rec_15",
+    "name": "Golden Bread & Potato Toasties",
+    "category": "Snack",
+    "prep_time_min": 15,
+    "difficulty": "Easy",
+    "key_ingredients": ["bread", "potato"],
+    "optional_ingredients": ["onion", "coriander", "carrot", "cheese"],
+    "steps": [
+      "Boil and mash 1–2 potatoes; mix with finely chopped onion, grated carrot, coriander, salt, and mild spices.",
+      "Spread the mixture evenly over bread slices.",
+      "Toast in a lightly greased pan until crisp and golden on both sides.",
+      "Slice into triangles and serve warm."
+    ],
+    "tip": "Turns leftover bread slices and humble potatoes into a crisp evening snack."
+  },
+  {
+    "id": "rec_16",
+    "name": "Herby Paneer / Tofu Vegetable Stir-Fry",
+    "category": "Meal",
+    "prep_time_min": 15,
+    "difficulty": "Easy",
+    "key_ingredients": ["paneer", "carrot", "onion"],
+    "optional_ingredients": ["spinach", "tomato", "pepper", "garlic"],
+    "steps": [
+      "Cube fresh paneer or tofu and lightly pan-sear until golden.",
+      "Sauté sliced onion, carrot, and optional bell pepper on high heat for 3 minutes.",
+      "Add tomatoes or spinach, toss in paneer/tofu, and season lightly.",
+      "Serve hot with rice or flatbread."
+    ],
+    "tip": "Use fresh opened paneer promptly while flavor and texture are at their peak."
+  },
+  {
+    "id": "rec_17",
+    "name": "Green Herb Chutney Sandwich",
+    "category": "Snack",
+    "prep_time_min": 10,
+    "difficulty": "Easy",
+    "key_ingredients": ["coriander", "bread", "cucumber"],
+    "optional_ingredients": ["mint", "tomato", "lemon", "cheese"],
+    "steps": [
+      "Blend rinsed coriander, optional mint, a squeeze of lemon juice, and salt with a splash of water into a thick chutney.",
+      "Spread chutney thinly across bread slices.",
+      "Layer thin cucumber and fresh tomato slices on top.",
+      "Close the sandwich, slice neatly, and serve."
+    ],
+    "tip": "Ideal for rescuing bunches of fresh coriander or mint before they wilt."
+  },
+  {
+    "id": "rec_18",
+    "name": "Banana Cinnamon French Toast",
+    "category": "Breakfast",
+    "prep_time_min": 12,
+    "difficulty": "Easy",
+    "key_ingredients": ["bread", "milk", "banana"],
+    "optional_ingredients": ["egg", "cinnamon", "honey"],
+    "steps": [
+      "Whisk 1/2 cup milk, half a mashed ripe banana, cinnamon, and an optional egg in a shallow dish.",
+      "Dip bread slices briefly on both sides so they absorb the mixture without getting soggy.",
+      "Cook on a lightly greased pan for 2–3 minutes per side until golden.",
+      "Top with remaining sliced banana and serve."
+    ],
+    "tip": "Slightly firm bread soaks up the banana-milk batter cleanly."
+  }
+]

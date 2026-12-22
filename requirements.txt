@@ -1,0 +1,12 @@
+# FoodGuard AI - Tested CPU-compatible dependencies (Python 3.10)
+streamlit==1.65.0
+tensorflow-cpu==2.18.1
+keras==3.12.4
+numpy==1.26.4
+pandas==2.3.3
+pillow==12.3.0
+plotly==7.2.0
+scikit-learn==1.7.2
+matplotlib==3.10.9
+reportlab==5.1.0
+pytest==9.2.0
